@@ -1,0 +1,128 @@
+"""
+Operadores
+"""
+#Operadores aritmeticos
+print(f"Suma = 10 + 3 = {10 + 3}")
+sum= 10 + 3
+print(sum)
+
+print(f"Resta = 10 - 3 = {10 - 3}")
+min= 10 - 3 
+print(min)
+awo= 10- 3
+print (awo)
+
+print(f"Multiplicacion = 10 * 3 = {10 * 3}")
+por= 10 * 3
+print(por)
+
+print(f"Division = 10 / 3 = {10 / 3}")
+div= 10 / 3
+print(div)
+
+print(f"Modulo = 10 % 3 = {10 % 3}")
+
+print(f"Exponente = 10 ** 3 = {10 ** 3}")
+
+print(f"division entera = 10 // 3 = {10 // 3}")
+
+#Operadores de comparacion
+print(f"igualdad = 10 == 3 = {10 == 3}")
+
+print(f"desigualdad = 10 != 3 = {10 != 3}")
+print(f"mayor que = 10 > 3 = {10 > 3}")
+print(f"menor o igual que  = 10 <= 3 = {10 <= 3}")
+
+#Operadores logicos 
+print (f"AND= 10 + 3 == 13 and 5 - 1 ==4 = {10 + 3 == 13 and 5 - 1 ==4}")
+print(f"OR = 10 + 3 == 13 or 5 - 1 == 4 = {10 + 3 == 13 or 5 - 1 == 6}")
+print(f"Not = 10 + 3 == 13 = { 10 + 3 == 13}")
+print(f"Not = not (10 + 3 == 13) = {not (10 + 3 == 13)}")
+
+#Operadores de asignacion 
+my_number  = 10 #una asignacion 
+print(my_number)
+my_number += 2 #suma asignacion
+print(my_number)
+my_number -=1  #resta asignacion 
+print(my_number)
+my_number *= 2 #multiplicacion asignacion  
+print(my_number)
+my_number /= 1 # division asignacion
+print(my_number)
+my_number %= 2 #modulo asignacion
+print(my_number)
+my_number **= 2 #exponente asignacion 
+print(my_number)
+my_number //= 1 #division entera asignacion
+print(my_number)
+
+#operadores de identidad 
+my_new_number = my_number 
+print(f"my_number is my_new_number es {my_number is my_new_number}" )
+ 
+my_new_number_new = my_number
+print(f"my_number is my_new_number_new es {my_number is my_new_number_new}" )                   
+
+print(f"my_number is not my_new_number_new es {my_number is not my_new_number_new}")
+
+#Operadores de pertenencia
+print(f" 'g' in 'Gaspar'{'g' in 'Gaspar'} ")
+
+print(f" 'G' in 'Gaspar'{'G' in 'Gaspar'} ")
+print(f" 'B' not in 'Gaspar'{'B' not in 'Gaspar'} ")
+
+#Operadores bit 
+A= 10 #1010
+B= 3 #0011
+
+print(f"AND = 10 & 3 = {10 & 3}") #2 0010 
+print(f"OR = 10 | 3 = {10 | 3}") #11   1011   
+print(f"XOR = 10 ^ 3 = {10 ^ 3}") #9 1001
+print(f"NOT = ~10 = {~10}") #-11
+print(f"desplazamiento a la derecha = 10 >> 2 = {10 >> 2}") #2 0010
+print(f"desplazamiento a la izquierda = 10 << 2 = {10 << 2}") #40 101000
+
+"""
+Estructuras de control
+
+"""
+#Condicionales
+
+my_string = "Flor"
+
+if my_string == "Gaspar":
+    print("my_string es 'Gaspar'")
+elif my_string == "Flor":
+    print("my_string es 'Flor'")
+else:
+    print("my_string no es Gaspar")
+
+#Iterativas
+for G in range (11):
+    print(G)
+G= 0
+while G<= 10: 
+    print(G)
+    G += 1
+#Manejo de excepciones
+try:
+    print(10/0)
+except ZeroDivisionError:
+   print("ERROR: no se puede dividir por cero")
+finally:
+    print("Ah finalizado del manejo de error")
+
+try:
+    print(10/2)
+except ZeroDivisionError:
+   print("ERROR: no se puede dividir por cero")
+finally:
+    print("Ah finalizado del manejo de excepciones")
+
+"""
+Ejercicios extras
+"""
+for number2 in range(10, 56):
+    if number2 % 2== 0 and number2 != 16 and number2 % 3 != 0:
+        print(number2)
